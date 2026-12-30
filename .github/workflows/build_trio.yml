@@ -230,8 +230,7 @@ jobs:
   build:
     name: Build
     needs: [check_status]
-    runs-on: xcode-27
-    permissions:
+    runs-on: blacksmith-6vcpu-macos-27    permissions:
       contents: write
     outputs:
       stage: ${{ steps.after_build.outputs.stage }}
